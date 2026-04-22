@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employee Code</title>
+</head>
+<body style="text-align:center;">
+  <h1>Mã nhân viên</h1>
+  <p>V250600023</p>
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=V250600023">
+</body>
+</html>
